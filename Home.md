@@ -7,3 +7,6 @@ Pour l'entreprise Woodytoys, notre objectif est de mettre en place des services 
 * mise en place du serveur VoIP
 
 Dans un premier temps, nous procéderont à leur installation, puis leur configuration et enfin aux solutions de troubleshooting et de monitoring.
+
+# Schéma Logique 
+![](https://gyazo.com/13aba769a3ce8c580edbeb61e6f17bf6)
