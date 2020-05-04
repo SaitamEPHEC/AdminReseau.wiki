@@ -8,5 +8,8 @@ Pour l'entreprise Woodytoys, notre objectif est de mettre en place des services 
 
 Dans un premier temps, nous procéderont à leur installation, puis leur configuration et enfin aux solutions de troubleshooting et de monitoring.
 
-# Schéma Logique 
-![](file:///C:/Users/User/Documents/EPHEC/BLOC_2/2eme%20quadri/Admin-R%C3%A9seau/Sch%C3%A9mas%20r%C3%A9seaux/Sch%C3%A9ma%20Logique.png)
+# Le schéma réseau Woodytoys
+![Schéma Logique](https://user-images.githubusercontent.com/43479118/81011742-bf8a4e80-8e58-11ea-9634-5aa37ec1d587.png)
+
+# Le schéma du prototype
+![Schéma Physique](https://user-images.githubusercontent.com/43479118/81011873-f2ccdd80-8e58-11ea-8413-ddab26ba3f77.png)
