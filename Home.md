@@ -9,4 +9,4 @@ Pour l'entreprise Woodytoys, notre objectif est de mettre en place des services 
 Dans un premier temps, nous procéderont à leur installation, puis leur configuration et enfin aux solutions de troubleshooting et de monitoring.
 
 # Schéma Logique 
-![](https://gyazo.com/13aba769a3ce8c580edbeb61e6f17bf6)
+![](file:///C:/Users/User/Documents/EPHEC/BLOC_2/2eme%20quadri/Admin-R%C3%A9seau/Sch%C3%A9mas%20r%C3%A9seaux/Sch%C3%A9ma%20Logique.png)
