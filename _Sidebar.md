@@ -15,9 +15,14 @@
    4.1 Installation <br/>
    4.2 Configuration <br/>
    4.3 Maintenance <br/>
-   4.4 Monitoring <br/>
+   4.4 [Monitoring](Monitoring-mail) <br/>
    4.5 Troubleshooting <br/>
 5. **Web** <br/>
-6. **Mail** <br/>
+6. **Mail**<br/>
+   6.1 Installation <br/>
+   6.2 Configuration <br/>
+   6.3 Maintenance <br/>
+   6.4 Monitoring <br/>
+   6.5 Troubleshooting <br/>
 7. **VoIP** <br/>
 
