@@ -1,0 +1,1 @@
+Aussi bien pour les test de notre serveur voip que le troubleshooting nous avons utilisé Zoiper5 ([lien pour le télécharger](https://www.zoiper.com/en/voip-softphone/download/current))
