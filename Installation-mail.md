@@ -1,1 +1,2 @@
-sudo docker-compose up -d
+test
+$ sudo docker-compose up -d
