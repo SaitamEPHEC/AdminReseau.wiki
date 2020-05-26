@@ -20,7 +20,7 @@ Ensuite, vous devrez arrêter et supprimer les conteneurs dockers contenant les 
 **utilisateur direction**: `sudo docker stop direction` puis `sudo docker rm direction`<br/>
 **utilisateur atelier** : `sudo docker stop atelier` puis `sudo docker rm atelier`<br/>
 
-Enfin, depuis le répertoire contenant le fichier _docker-compose.yml_ ([celui-ci](https://github.com/SaitamEPHEC/AdminReseau/blob/master/dns/interne/docker-compose.yml), lancez la commande correspondant au conteneur que vous voulez redémarrer : <br/>
+Enfin, depuis le répertoire contenant le fichier _docker-compose.yml_ ([celui-ci](https://github.com/SaitamEPHEC/AdminReseau/blob/master/dns/interne/docker-compose.yml)), lancez la commande correspondant au conteneur que vous voulez redémarrer : <br/>
 **résolveur** : `sudo docker-compose up -d resolveur`<br/>
 **soa interne** : `sudo docker-compose up -d soa_interne`<br/>
 **utilisateur administration** : `sudo docker-compose up -d administration`<br/>
