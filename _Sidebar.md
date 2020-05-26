@@ -14,7 +14,11 @@
    4.2 [Configuration](Configuration-DNS-Interne)<br/>
    4.3 [Maintenance](Maintenance-DNS-Interne)<br/>
    4.4 [Monitoring](Monitoring-DNS-Interne)<br/>
-5. **Web** <br/>
+5. **Web/DB** <br/>
+   5.1 [Installation](Installation-Web/DB)<br/>
+   5.2 [Configuration](Configuration-Web/DB)<br/>
+   5.3 [Maintenance](Maintenance-Web/DB)<br/>
+   5.4 [Monitoring](Monitoring-DNS-Web/DB)<br/>
 6. **Mail**<br/>
    6.1 [Installation](Installation-Mail) <br/>
    6.2 [Configuration](Configuration-Mail) <br/>
