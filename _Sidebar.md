@@ -10,10 +10,10 @@
    3.3 [Maintenance](Maintenance-DNS-Externe)<br/>
    3.4 [Monitoring](Monitoring-DNS-Externe)<br/>
 4. **DNS interne** <br/>
-   4.1 Installation <br/>
-   4.2 Configuration <br/>
-   4.3 Maintenance <br/>
-   4.4 Monitoring <br/>
+   4.1 [Installation](Installation-DNS-Interne)<br/>
+   4.2 [Configuration](Configuration-DNS-Interne)<br/>
+   4.3 [Maintenance](Maintenance-DNS-Interne)<br/>
+   4.4 [Monitoring](Monitoring-DNS-Interne)<br/>
 5. **Web** <br/>
 6. **Mail**<br/>
    6.1 [Installation](Installation-Mail) <br/>
