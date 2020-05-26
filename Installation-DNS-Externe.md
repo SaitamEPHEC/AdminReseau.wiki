@@ -1,4 +1,4 @@
-1. Téléchargez le fichier [docker-compose.yml](https://github.com/SaitamEPHEC/AdminReseau/blob/master/dns/soa-externe/docker-compose.yml) <br/>
+1. Téléchargez le fichier [docker-compose.yml](https://github.com/SaitamEPHEC/AdminReseau/blob/master/dns/soa-externe/docker-compose.yml)
 
 2. Dans le répertoire où se trouve votre fichier docker-compose.yml, lancez la commande la suivante : 
    `$ docker-compose up -d`
