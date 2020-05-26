@@ -25,3 +25,7 @@
    6.3 [Maintenance](Maintenance-Mail) <br/>
    6.4 [Monitoring](Monitoring-Mail) <br/>
 7. **VoIP** <br/>
+   6.1 [Installation](Installation-voip) <br/>
+   6.2 [Configuration](Configuration-voip) <br/>
+   6.3 [Maintenance](Maintenance-voip) <br/>
+   6.4 [Monitoring](Monitoring-voip) <br/>
