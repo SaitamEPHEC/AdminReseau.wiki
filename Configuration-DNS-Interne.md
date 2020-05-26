@@ -6,7 +6,7 @@ Pour modifier les configurations du soa interne, modifiez [les fichiers de confi
 
 Pour modifier les configurations réseaux des utilisateurs, modifiez [les fichiers de config network](https://github.com/SaitamEPHEC/AdminReseau/tree/master/dns/interne/network)
 
-Une fois les fichiers de configurations modifiés, vous devrez reconstruire les images des services modifiés en vous plaçant dans le répertoire contenant le Dockerfile en question et en lançant la commande correspondant aux services modifiés : <br/>
+Une fois les fichiers de configurations modifiés, vous devrez reconstruire les images des services modifiés en vous plaçant dans le répertoire contenant le Dockerfile en question et en lançant la commande correspondant au service modifié : <br/>
 **résolveur** : `sudo docker build -t saitam/resolveur:latest .`<br/>
 **soa interne** : `sudo docker build -t saitam/soa_interne:latest .` <br/>
 **utilisateur administration** : `sudo docker build -t saitam/administration:latest .`<br/>
