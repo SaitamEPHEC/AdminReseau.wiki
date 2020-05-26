@@ -1,0 +1,1 @@
+Les configurations de Squirrelmail se trouvent [ici](https://github.com/SaitamEPHEC/AdminReseau/blob/master/mail2/config.php)
