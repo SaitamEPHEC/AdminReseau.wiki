@@ -6,7 +6,7 @@
    2.2 Rapport Client <br/>
    2.3 Rapport Sécurité <br/>
 3. **DNS** <br/>
-   3.1 **DNS externe **<br/>
+   3.1 **DNS externe**<br/>
       3.1.1 Installation <br/>
       3.1.2 Configuration <br/>
       3.1.3 Maintenance <br/>
