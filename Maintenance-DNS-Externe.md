@@ -1,1 +1,1 @@
-Le service DNS ne nécessite pas de maintenance. S'il est nécessaire de mettre à jour un fichier de zone ou une configuration DNS, rendez-vous [ici](https://github.com/SaitamEPHEC/AdminReseau/wiki/Configuration-DNS-Externe) pour toute modification. 
+Le service DNS externe ne nécessite pas de maintenance. S'il est nécessaire de mettre à jour un fichier de zone ou une configuration DNS externe, rendez-vous [ici](https://github.com/SaitamEPHEC/AdminReseau/wiki/Configuration-DNS-Externe) pour toute modification. 
