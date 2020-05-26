@@ -10,19 +10,16 @@
    3.2 Configuration <br/>
    3.3 Maintenance <br/>
    3.4 Monitoring <br/>
-   3.5 Troubleshooting <br/>
 4. **DNS interne** <br/>
    4.1 Installation <br/>
    4.2 Configuration <br/>
    4.3 Maintenance <br/>
    4.4 Monitoring <br/>
-   4.5 Troubleshooting <br/>
 5. **Web** <br/>
 6. **Mail**<br/>
    6.1 [Installation](Installation-mail) <br/>
    6.2 [Configuration](Configuration-mail) <br/>
    6.3 [Maintenance](Maintenance-mail) <br/>
    6.4 [Monitoring](Monitoring-mail) <br/>
-   6.5 [Troubleshooting](Troubleshooting-mail) <br/>
 7. **VoIP** <br/>
 
