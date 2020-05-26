@@ -1,3 +1,4 @@
+Tout d'abord afin de modifier les configurations du serveur mail, il vous faudra télécharger l'ensemble des fichiers de configuration ainsi que le Dockerfile.[Config](https://github.com/SaitamEPHEC/AdminReseau/blob/master/mail2)
 Les configurations de Squirrelmail se trouvent [ici](https://github.com/SaitamEPHEC/AdminReseau/blob/master/mail2/config.php) <br/>
 Les configurations de Postfix se trouvent [ici](https://github.com/SaitamEPHEC/AdminReseau/blob/master/mail2/main.cf)
 
