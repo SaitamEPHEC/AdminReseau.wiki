@@ -7,7 +7,7 @@ Tout d'abord afin de modifier les configurations du serveur web ou de chacun des
 [site web intranet](https://github.com/SaitamEPHEC/AdminReseau/blob/master/web/web_intra)
 
 Vous pouvez également changer les paramètres du reverse proxy en changeant le contenu du fichier de configuration que vous avez créé en copiant celui-ci :
-[nginx_conf](https://github.com/SaitamEPHEC/AdminReseau/blob/master/web/reverse-proxy)
+[nginx_conf](https://github.com/SaitamEPHEC/AdminReseau/blob/master/web/reverse-proxy/)
 
 Et finalement vous pouvez changer les ports des différents services et autres en modifiant le [docker-compose.yml](https://github.com/SaitamEPHEC/AdminReseau/blob/master/web/docker-compose.yml)
 
