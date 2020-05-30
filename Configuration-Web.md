@@ -15,4 +15,4 @@ Une fois les fichiers de configurations modifiés, vous devrez reconstruire l'im
 
 Ensuite, vous devrez arrêter et supprimer docker-compose contenant les anciennes configurations, à l'aide des commandes : `sudo docker rmi -f $(sudo docker images -a -q)`
 
-Enfin, depuis le répertoire contenant le fichier docker-compose.yml, lancez la commande sudo docker-compose up -d pour relancer le conteneur.
+Enfin, depuis le répertoire contenant le fichier docker-compose.yml, lancez la commande `sudo docker-compose up -d` pour relancer le conteneur.
