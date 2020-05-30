@@ -1,0 +1,1 @@
+Le service Web ne nécessite pas de maintenance. S'il est nécessaire de mettre à jour un site ou une configuration pour le reverse proxy, rendez-vous [ici](https://github.com/SaitamEPHEC/AdminReseau/wiki/Configuration-Web) pour toute modification. 
