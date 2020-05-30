@@ -11,8 +11,8 @@ Vous pouvez également changer les paramètres du reverse proxy en changeant le 
 
 Et finalement vous pouvez changer les ports des différents services et autres en modifiant le [docker-compose.yml](https://github.com/SaitamEPHEC/AdminReseau/blob/master/web/docker-compose.yml)
 
-Une fois les fichiers de configurations modifiés, vous devrez reconstruire l'image en vous plaçant dans le répertoire contenant le Dockerfile et en lançant la commande : sudo docker build -t saitam/web_vitrine:latest . ou sudo docker build -t saitam/web_b2b:latest et finalement sudo docker build -t saitam/web_intra:latest
+Une fois les fichiers de configurations modifiés, vous devrez reconstruire l'image en vous plaçant dans le répertoire contenant le Dockerfile et en lançant la commande : `sudo docker build -t saitam/web_vitrine:latest .` ou `sudo docker build -t saitam/web_b2b:latest` et finalement `sudo docker build -t saitam/web_intra:latest`
 
-Ensuite, vous devrez arrêter et supprimer docker-compose contenant les anciennes configurations, à l'aide des commandes : sudo docker rmi -f $(sudo docker images -a -q)
+Ensuite, vous devrez arrêter et supprimer docker-compose contenant les anciennes configurations, à l'aide des commandes : `sudo docker rmi -f $(sudo docker images -a -q)`
 
 Enfin, depuis le répertoire contenant le fichier docker-compose.yml, lancez la commande sudo docker-compose up -d pour relancer le conteneur.
