@@ -5,7 +5,7 @@
    2.1 [Mission 3](Mission-3) <br/>
    2.2 [Commentaire feedback mission 3](feedback) <br/>
    2.3 [Mission final](Mission-final) <br/>
-   2.3 [Commentaires personnels](Commentaires-personnels) <br/>
+   2.4 [Commentaires personnels](Commentaires-personnels) <br/>
 3. **DNS externe**<br/>
    3.1 [Installation](Installation-DNS-Externe)<br/>
    3.2 [Configuration](Configuration-DNS-Externe)<br/>
